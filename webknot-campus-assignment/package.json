@@ -1,0 +1,19 @@
+{
+  "name": "webknot-campus-assignment",
+  "version": "1.0.0",
+  "description": "Campus Event Management - Reporting Prototype (Express + SQLite)",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/index.js",
+    "start": "NODE_ENV=production node src/index.js",
+    "seed": "node src/seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^5.1.7"
+  }
+}

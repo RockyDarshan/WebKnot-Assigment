@@ -1,0 +1,56 @@
+### Health Check
+GET http://localhost:3000/
+
+###
+### List Colleges
+GET http://localhost:3000/colleges
+
+###
+### List Events  
+GET http://localhost:3000/events
+
+###
+### Create New Event
+POST http://localhost:3000/events
+Content-Type: application/json
+
+{
+  "college_id": 1,
+  "title": "VS Code Workshop", 
+  "type": "Workshop",
+  "start_at": "2025-09-08T10:00:00Z",
+  "venue": "Computer Lab"
+}
+
+###
+### Register Student to Event
+POST http://localhost:3000/events/1/register
+Content-Type: application/json
+
+{
+  "student_id": 1
+}
+
+###
+### Event Popularity Report
+GET http://localhost:3000/reports/event-popularity
+
+###
+### Top Students Report
+GET http://localhost:3000/reports/top-students
+
+###
+### Student Participation Report  
+GET http://localhost:3000/reports/student-participation/1
+
+###
+### Event Stats (all)
+GET http://localhost:3000/reports/event-stats
+
+###
+### Event Stats filtered by type
+GET http://localhost:3000/reports/event-stats?type=Workshop
+
+###
+### Event Stats filtered by college
+GET http://localhost:3000/reports/event-stats?college_id=1
